@@ -3,8 +3,7 @@
 A high-level **Full HD (`1080×1920`, `30fps`)** cinematic 3D-animated Hindi moral story Reel ready to upload to Instagram Reels / YouTube Shorts.
 
 ## Direct Download
-- **Full HD Video (`1080×1920`, ~25.6 MB):** [Download `toote_matke_ki_khushboo_hd.mp4`](https://github.com/spengamer57-oss/toote-matke-ki-khushboo-reel/releases/download/v1.0/toote_matke_ki_khushboo_hd.mp4)
-- **GitHub Release Page:** [v1.0 Release](https://github.com/spengamer57-oss/toote-matke-ki-khushboo-reel/releases/tag/v1.0)
+- **Full HD Video (`1080×1920`, ~25.6 MB):** [Download `toote_matke_ki_khushboo_hd.mp4`](https://github.com/spengamer57-oss/toote-matke-ki-khushboo-reel/raw/main/toote_matke_ki_khushboo_hd.mp4)
 
 ## What's Inside
 - **7 cohesive hyper-realistic 3D animation scenes** (`scenes/01_*.jpg` to `07_*.jpg`)
